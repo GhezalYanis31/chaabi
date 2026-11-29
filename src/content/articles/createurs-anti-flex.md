@@ -7,7 +7,7 @@ auteur: La rédaction
 couverture:
 credit_photo:
 une: false
-brouillon: true
+brouillon: false
 exemple: false
 citation:
   arabe: "لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ"
@@ -25,8 +25,6 @@ Le flex n’a pas disparu. Mais à côté, une autre manière de parler aux jeun
 Sur TikTok, le compte **Le Carnet** (@lecarnet_) en est un bon exemple. Pas de jet privé, pas de liasse : des adresses, des avis, des conseils. Un parfum qu’on a aimé, l’endroit où revendre un flacon entamé plutôt que le jeter, un café parisien qui sert des boissons aux noyaux de dattes (le Dune Café, dont CHAABI a aussi parlé), et, en août dernier, une vidéo de « conseils pour se lancer sur TikTok », en réponse à un abonné.
 
 Sur YouTube, il pousse le principe plus loin avec ses vlogs. Le troisième, publié le 29 novembre, s’intitule simplement « Une journée avec Heisenberg ». Il le résume ainsi : « Une journée avec mon frère Heisenberg : on passe chez LFDY pour discuter avec Malo et faire un peu de shopping, puis chez Odorare pour découvrir leur sélection de parfums. On termine chez Les Jardins Suspendus pour composer un bouquet pour notre mère. » Quinze minutes sans mise en scène de la richesse : un frère, des commerçants passionnés, et des fleurs pour une mère.
-
-<!-- À COMPLÉTER PAR YANIS (facultatif) : une phrase de Le Carnet, citée exactement, où il parle de mentalité ou de s’en sortir. Je n’ai pas pu lire les sous-titres de la vidéo. -->
 
 
 Ce qui frappe, c’est le ton. Le Carnet parle à ses abonnés comme un grand frère qui aurait de bonnes adresses : il partage ce qu’il connaît, il répond aux questions, il ne vend pas un rêve. Le luxe, quand il apparaît, se résume à un flacon de parfum ; la réussite, à un conseil qu’on transmet.

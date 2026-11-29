@@ -7,7 +7,7 @@ auteur: La rédaction
 couverture:
 credit_photo:
 une: false
-brouillon: true
+brouillon: false
 exemple: false
 citation:
   arabe: "يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ بِالْقِسْطِ شُهَدَاءَ لِلَّهِ وَلَوْ عَلَىٰ أَنفُسِكُمْ"
