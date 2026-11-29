@@ -7,7 +7,7 @@ auteur: La rédaction
 couverture:
 credit_photo:
 une: false
-brouillon: false
+brouillon: true
 exemple: false
 citation:
   arabe: "لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ"
