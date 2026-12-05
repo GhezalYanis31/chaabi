@@ -1,13 +1,13 @@
 ---
 titre: "Le Musée imaginaire d’Oli : de Toulouse au Grand Palais, une tête grande ouverte"
 rubrique: scenes
-date: 2026-12-04
+date: 2026-12-05
 chapo: "Jusqu’au 21 février, Oli installe au Grand Palais son « musée imaginaire » : plus d’une centaine d’œuvres, de Warhol à Invader, de Soulages à Basquiat, accrochées sans hiérarchie à côté d’un maillot de Zidane et de brouillons de chansons. Une exposition née aux Abattoirs de Toulouse, qui a changé d’échelle sans changer de promesse : l’art appartient à tout le monde."
 auteur: La rédaction
 couverture:
 credit_photo:
 une: false
-brouillon: true
+brouillon: false
 exemple: false
 citation:
   arabe: "اقْرَأْ وَرَبُّكَ الْأَكْرَمُ الَّذِي عَلَّمَ بِالْقَلَمِ"
