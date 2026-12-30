@@ -1,11 +1,11 @@
 ---
 titre: "Hugo Grau, le noble art en tenue de défilé"
 rubrique: portraits
-date: 2026-12-28
+date: 2026-12-30
 chapo: "Né aux Sables-d’Olonne en 2001, formé dans un club né dans le garage familial, Hugo Grau est vice-champion d’Europe de boxe en 2026. Il défile aussi pour des maisons de mode. Portrait d’un boxeur qui vise Los Angeles 2028 et refuse de choisir entre le ring et les podiums."
 auteur: La rédaction
 une: false
-brouillon: true
+brouillon: false
 exemple: false
 ---
 
